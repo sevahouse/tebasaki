@@ -8,7 +8,8 @@ button{border:none;padding:0;background:none}
 img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
 svg{pointer-events:none}
 .icon{width:1.3em;height:1.3em;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-[hidden],.sp,.menu,.sound[aria-pressed=false] .on,.sound[aria-pressed=true] .off{display:none!important}
+.menu{display:none}
+[hidden],.sp,.sound[aria-pressed=false] .on,.sound[aria-pressed=true] .off{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 :focus-visible{outline:4px solid #0752ac;outline-offset:6px}
 h2,header,.go,.play,.store,.dismiss,.caller span,.pop,.outro strong,.pager span{font-weight:900;-webkit-text-stroke:.03em;line-height:1.5}
