@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffeb89">
+<meta name="description" content="いぬ、ねこ、てばさき。「てばさきビンゴ」で出会える、にぎやかな生き物たちのずかんです。">
+<title>てばさきずかん ｜ てばさきビンゴ</title>
+<link rel="icon" href="img/reachTeva.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="zukan.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M8 4l8 8-8 8"/></symbol>
+<symbol id="book" viewBox="0 0 28 24"><path d="M14 6Q8 2 2 4v16q6-2 12 2 6-4 12-2V4q-6-2-12 2v16"/></symbol>
+<symbol id="speaker" viewBox="0 0 28 24"><path d="M3 8h5l7-5v18l-7-5H3z"/></symbol>
+<symbol id="star" viewBox="0 0 48 48"><path d="M23 3l7 13 15 2-11 11 3 15-14-7-13 7 3-16L2 18l15-2Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round" fill="currentColor"/></symbol>
+<symbol id="note" viewBox="0 0 48 48"><path d="M22 33V6q7 11 18 12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><ellipse cx="15" cy="35" rx="11" ry="8" fill="currentColor"/></symbol>
+<symbol id="rays" viewBox="0 0 56 54"><path d="M40 18l-4-15M25 28L9 15M19 46L3 45" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="6"/></symbol>
+</defs></svg>
+<div class="cover">
+  <header>
+    <a class="brand" href="#top"><img src="img/titleTeva.png" alt="">てばさきビンゴ</a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#about">てばさきって？</a><a href="#friends">なかまたち</a><a href="#app">アプリ紹介</a>
+    </nav>
+    <button type="button" class="sound" aria-label="効果音" aria-pressed="false">
+      <svg class="icon" viewBox="0 0 28 24"><use href="#speaker"/><path class="off" d="M20 9l6 6m0-6-6 6"/><path class="on" d="M19 8q4 4 0 8m4-12q7 8 0 16"/></svg>
+      <span>音なし</span>
+    </button>
+    <button class="menu" type="button" aria-label="メニュー" aria-expanded="false"><i></i></button>
+  </header>
+  <div class="party" aria-hidden="true"></div>
+  <div class="stage">
+    <div class="sprinkles" aria-hidden="true"></div>
+    <div class="centerpiece">
+      <h1><img src="img/wordmark.svg" alt="てばさきずかん" width="518" height="295"></h1>
+      <a class="go" href="#friends"><svg aria-hidden="true" class="icon"><use href="#book"/></svg>ずかんをひらく<svg class="icon" aria-hidden="true"><use href="#arr"/></svg></a>
+    </div>
+    <button class="mascot blue" data-say="ビンゴ！" aria-label="青ぱんてばに話しかける"><svg aria-hidden="true"><use href="#rays"/></svg><img src="img/MainTevaBlue.png" alt="青ぱんてば"></button>
+    <button class="mascot pink" data-say="わーい！" aria-label="ピンクぱんてばに話しかける"><svg aria-hidden="true"><use href="#rays"/></svg><img src="img/MainTevaPink.png" alt="ピンクぱんてば"></button>
+    <a class="parade" href="#chibi" aria-label="ちびてばのページへ"><img src="img/TevaMiniGreen.png" alt=""><img src="img/TevaMidBlue.png" alt=""><img src="img/TevaMidPink.png" alt=""></a>
+    <a class="caller" href="#reach" aria-label="リーチてばのページへ"><span>リーチ！</span><img src="img/reachTeva.png" alt=""><img src="img/reachTeva.png" alt=""></a>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 31Q124 78 295 49T615 34T935 47T1240 36T1440 35V80H0Z"/></svg>
+</div>
+<main>
+  <section id="about">
+    <h2 class="headline">てばさきって？</h2>
+    <p>いぬ、ねこ、てばさき。<br>「てばさき」は、いきものの種類です。</p>
+    <p>みんなのほんとうの名前は、ひみつ。<br>ここでは、人間がかってにつけた<br class="sp">呼び名でご紹介します。</p>
+  </section>
+  <section id="friends" aria-label="てばさきのなかまたち">
+    <div class="binding">
+      <div class="index" aria-label="読みたいページを選ぶ">
+        <a href="#title"><img src="img/titleTeva.png" alt="">タイトルてば</a>
+        <a href="#blue"><img src="img/MainTevaBlue.png" alt="">青ぱんてば</a>
+        <a href="#pink"><img src="img/MainTevaPink.png" alt="">ピンクぱんてば</a>
+        <a href="#chibi"><img src="img/TevaMiniGreen.png" alt="">ちびてば</a>
+        <a href="#reach"><img src="img/reachTeva.png" alt="">リーチてば</a>
+        <a href="#dj"><img src="img/paripi.png" alt="">DJてば</a>
+      </div>
+      <div class="paper">
+        <div class="pager">
+          <button type="button" aria-label="前のてばさき"><svg class="icon"><use href="#arr"/></svg></button>
+          <span aria-live="polite"></span>
+          <button type="button" aria-label="次のてばさき"><svg class="icon"><use href="#arr"/></svg></button>
+        </div>
+        <article id="title" style="--color:#ffe69a">
+          <div class="art"><button aria-label="タイトルてばを目立たせる"><img src="img/titleTeva.png" alt="三角帽子とカラフルなパンツのタイトルてば"></button></div>
+          <div class="copy"><h2>タイトルてば</h2>
+          <p>とにかく目立ちたがり屋のてばさき。<br>はでなパンツに三角ぼうしで、<br>タイトル画面に登場します。</p>
+          <p>アプリをひらいたら、いちばん最初に、<br>いちばん大きく。もう大満足です。</p></div>
+        </article>
+        <article id="blue" style="--color:#b4e4ff">
+          <div class="art"><button aria-label="青ぱんてばとビンゴ！"><img src="img/MainTevaBlue.png" alt="ピンクのリボンをつけた青ぱんてば"></button></div>
+          <div class="copy"><h2>青ぱんてば</h2>
+          <p>ビンゴ大会の進行役。<br>なぜって、「ビンゴ！」って<br>言いたいからです。</p>
+          <p>てばさきはみんな、ポップコーンが<br>だいすきです。この子はもっと、<br>だいすきです。</p></div>
+        </article>
+        <article id="pink" style="--color:#ffc9dd">
+          <div class="art"><button aria-label="きょうだいと遊ぶ"><img src="img/MainTevaPink.png" alt="さかさまのピンクぱんてば"></button></div>
+          <div class="copy"><h2>ピンクぱんてば</h2>
+          <p>きょうだいで遊ぶのがだいすき。</p>
+          <p>青ぱんてばがビンゴ大会の進行を<br>しているので、お手伝いにきました。</p>
+          <p>いっしょに遊べるなら、<br>なんだって楽しいのです。</p></div>
+        </article>
+        <article id="chibi" style="--color:#b2ebc9">
+          <div class="art"><button aria-label="ちびてばたちを呼ぶ"><img src="img/TevaMidBlue.png" alt="水色のちびてば"><img src="img/TevaMidPink.png" alt="ピンクのちびてば"><img src="img/TevaMiniGreen.png" alt="緑のちびてば"></button></div>
+          <div class="copy"><h2>ちびてば</h2>
+          <p>ちいさなてばさき、略してちびてば。</p>
+          <p>たまごのまわりにいる３匹は、<br>青ぱんてばとピンクぱんてばの<br>きょうだいです。</p>
+          <p>なんだかにぎやかなので、<br>ついてきました。何をしているのかは、<br>よくわかっていません。</p></div>
+        </article>
+        <article id="reach" style="--color:#ffdcad">
+          <div class="art"><button aria-label="リーチてばを増やす"><img src="img/reachTeva.png" alt="片手をあげたリーチてば"></button></div>
+          <div class="copy"><h2>リーチてば</h2>
+          <p>「リーチ！」って言いたいだけ。</p>
+          <p>リーチボタンを押すたびに増えます。<br>しばらくすると「リーチ！」<br>またしばらくすると「リーチ！」</p>
+          <p>うるさくなったら、解散の笛をどうぞ。<br>すなおに解散します。</p></div>
+        </article>
+        <article id="dj" style="--color:#dccaff">
+          <div class="art"><button aria-label="DJてばと盛り上がる"><img src="img/paripi.png" alt="サングラスとヘッドホンでドーナツを回すDJてば"></button></div>
+          <div class="copy"><h2>DJてば</h2>
+          <p>DJにあこがれているてばさき。</p>
+          <p>何をしているのかはよくわからないので、<br>気分でドーナツを回しています。</p>
+          <p>パリピボタンを押すと、エアホーンで<br>会場を盛り上げようとがんばります。</p></div>
+        </article>
+        <div class="actions"><button type="button" class="play"></button><button type="button" class="dismiss" hidden>解散の笛</button></div>
+        <div class="volume"><button type="button" class="sound" aria-label="効果音" aria-pressed="false">
+      <svg class="icon" viewBox="0 0 28 24"><use href="#speaker"/><path class="off" d="M20 9l6 6m0-6-6 6"/><path class="on" d="M19 8q4 4 0 8m4-12q7 8 0 16"/></svg>
+      <span>音なし</span>
+    </button></div>
+        <span class="sr" role="status"></span>
+      </div>
+    </div>
+  </section>
+  <section id="app">
+    <div class="outro">
+      <p>「ビンゴ！」って言いたい子。<br>「リーチ！」って言いたい子。<br>なんだかにぎやかだから、ついてきた子。</p>
+      <p>そんなてばさきたちが集まったら、<br><strong>ビンゴ大会になりました。</strong></p>
+    </div>
+    <div class="appbody">
+      <div class="album">
+        <figure><img loading="lazy" src="img/screen-6015.png" alt="リーチてばたちが集まってきた抽選画面"></figure>
+        <figure hidden><img loading="lazy" src="img/screen-6016.png" alt="ビンゴ！と青ぱんてばが飛び出す画面"></figure>
+        <figure hidden><img loading="lazy" src="img/screen-6017.png" alt="スポットライトを浴びたDJてば"></figure>
+        <figure hidden><img loading="lazy" src="img/screen-6018.png" alt="大会の最後には記念撮影も"></figure>
+        <div class="shots"><button>抽選</button><button>ビンゴ</button><button>パリピ</button><button>おしまい</button></div>
+      </div>
+      <div class="details"><h2>てばさきビンゴ</h2>
+      <p>ビンゴ大会を楽しく盛り上げる、抽選と進行のお手伝いアプリです。</p>
+      <p>抽選範囲は1〜75と1〜90の2種類。抽選した番号は、あとからでも見返せます。大会の最後は、みんなで記念撮影をどうぞ。</p>
+      <a class="store" href="https://apps.apple.com/jp/app/id6813381859" target="_blank" rel="noopener noreferrer">App Store で見る <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
+      </div>
+    </div>
+    <aside><img src="img/reachTeva.png" alt=""><p>奥さんが描いた、よくわからない生物<br class="sp">「てばさき」が<br class="pc">好きすぎて<br class="sp">アプリにしてしまいました。</p><small>つくった人より</small></aside>
+  </section>
+</main>
+<footer><a href="#top"><svg class="icon" aria-hidden="true"><use href="#arr"/></svg>いちばん上へ</a><small>てばさきビンゴ</small></footer>
+</body>
+</html>
