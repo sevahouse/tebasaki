@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はじめてのビンゴ大会｜てばさきビンゴ</title><meta name="description" content="ビンゴ大会の所要時間シミュレーター、景品の工夫、子どもへの気配り、記念撮影、準備チェックリストをまとめました。"><meta property="og:title" content="はじめてのビンゴ大会｜てばさきビンゴ"><meta property="og:description" content="ビンゴ大会の所要時間シミュレーター、景品の工夫、子どもへの気配り、記念撮影、準備チェックリストをまとめました。"><meta property="og:type" content="article"><meta property="og:image" content="../../zukan/img/TevaMiniGreen.png">
+<link rel="icon" href="../../zukan/img/reachTeva.png"><link rel="stylesheet" href="../../base.css"><script defer src="../../main.js"></script></head>
+<body class="guide"><header><div class="wrap bar"><a href="../../index.html" class="brand"><img class="" src="../../zukan/img/reachTeva.png" alt="">てばさき</a>
+ <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="メニュー"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ <nav id="nav"><a href="../../index.html#about">てばさきって？</a><a href="../../zukan/index.html">ずかん</a><a href="../../bingo/index.html">ビンゴ</a><a href="../../index.html#news">おしらせ</a><a href="../../bingo/index.html#books"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>幹事さんへ</a></nav></div></header><main>
+<div class="paperhead"><div class="article"><a href="../../bingo/index.html#books"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg> 幹事さんのおたすけ帳</a><h1>はじめての<br class="narrow">ビンゴ大会</h1><p>準備から最後の記念撮影まで</p><img class="" src="../../zukan/img/TevaMiniGreen.png" alt=""></div></div>
+<article class="article">
+<div class="tools"><button id="copy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v13H9zM5 15H3V2h12v3"/></svg>リンクをコピー</button><button id="print"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9H22V17H18M6 14h12v8H6z"/></svg>印刷する</button></div><div id="result" role="status"></div>
+<p>「余興、ビンゴでいいんじゃない？」<br>そう言った人には、景品を渡す係をお願いしましょう。</p>
+<nav class="quick" aria-label="この記事の目次"><a href="#time">所要時間</a><a href="#prizes">景品</a><a href="#kids">子どもと遊ぶ</a><a href="#photos">写真</a><a href="#check">準備チェック</a></nav>
+<section id="time"><h2>ビンゴ大会、何分あればいい？</h2>
+<p>参加人数や景品の数によって、ビンゴ大会にかかる時間は変わります。まずは、どのくらい時間が必要なのか見積もってみましょう。</p>
+<div class="bingo-sim" id="bingo-sim">
+ <h3>所要時間シミュレーター</h3>
+ <div class="sim-fields">
+  <label for="sim-people">参加人数（人）<input id="sim-people" type="number" min="1" max="1000" step="1" value="30" inputmode="numeric"></label>
+  <label for="sim-prizes">景品の数（個）<input id="sim-prizes" type="number" min="1" max="30" step="1" value="10" inputmode="numeric"></label>
+  <label for="sim-pace">抽選のテンポ<select id="sim-pace"><option value="10">サクサク（1回10秒）</option><option value="20" selected>ふつう（1回20秒）</option><option value="30">のんびり（1回30秒）</option></select></label>
+  <label for="sim-gift">景品を渡す時間<select id="sim-gift"><option value="30">渡すだけ（30秒）</option><option value="60" selected>景品選び・写真撮影も（1分）</option><option value="90">開封して盛り上がる（1分30秒）</option></select></label>
+ </div>
+ <div class="sim-result" aria-live="polite"><p>所要時間の目安（抽選開始から景品を渡し終えるまで）</p><strong id="sim-total">計算中</strong><p id="sim-breakdown"></p></div>
+ <small>※1〜75の抽選、中央フリーのビンゴカードを1人1枚、景品は1人1個とした場合の概算です。抽選結果によって所要時間は変わります。あくまで目安としてご利用ください。</small>
+ <noscript>シミュレーターを使うにはJavaScriptを有効にしてください。</noscript>
+</div>
+<p><strong>最初のルール説明と、最後の記念撮影の時間も忘れずに。</strong> カードの配布なども含めて、別途時間を確保しておきましょう。</p>
+<p id="finish">予定より時間がかかったときに備えて、「時間が来たら、残った景品はまだ当たっていない人でじゃんけん」と、最初に伝えておくと安心です。</p>
+<a class="more" href="../../bingo/script/index.html">当日の困りごと・進行のヒントを見る</a></section>
+<section id="prizes"><h2>最後まで楽しんでもらう</h2>
+<p>豪華な景品が早々になくなってしまうと、ちょっと盛り下がってしまうもの。</p>
+<p>おすすめは、景品を中身の見えない大小の袋に詰めて、ビンゴした人に好きな袋を選んでもらうこと。最後の景品まで、何が出てくるかわかりません。</p>
+<aside><img class="" src="../../zukan/img/MainTevaBlue.png" alt=""><strong>大きいの、いっちゃえ！</strong></aside>
+<p>みんなに背中を押されて、両手で抱えた大きな袋。開けてみたら、うまい棒200本。……これ、当たりですよね？</p>
+<p>子ども会や学童なら、どの袋にも、もらって嬉しいものを入れておきましょう。みんなに同じおやつを入れて、おまけだけ変えるのも手です。</p>
+<details class="budget"><summary>3万円の配分例を見る（景品10個・おみやげ20個）</summary>
+<table><caption>30人にひとつずつ</caption><thead><tr><th>用意する個数</th><th>単価</th><th>合計</th></tr></thead><tbody>
+<tr><td>景品 1個</td><td>8,000円</td><td>8,000円</td></tr><tr><td>景品 2個</td><td>4,000円</td><td>8,000円</td></tr><tr><td>景品 3個</td><td>2,000円</td><td>6,000円</td></tr><tr><td>景品 4個</td><td>1,000円</td><td>4,000円</td></tr><tr><td>おみやげ 20個</td><td>200円</td><td>4,000円</td></tr></tbody><tfoot><tr><th>30人分</th><td colspan="2">30,000円</td></tr></tfoot></table>
+<a class="more" href="../../bingo/prizes/index.html">ほかの景品のアイデアを見る</a></details></section>
+<section id="kids"><h2>子どもたちとビンゴを楽しむ</h2>
+<p>大人にはおなじみのビンゴも、子どもたちにとっては初めての遊びかもしれません。</p>
+<p>ルール説明では、実際のカードを使って、真ん中を開けるところから一緒に始めましょう。</p>
+<p>数字を探すのに時間がかかる子もいます。特に最初の数回は、みんながカードを確認できたか、様子を見ながら抽選を進めましょう。</p>
+<p>また、なかなかビンゴにならない子への気配りも大切です。景品が当たらなかった子にも、ちょっとしたおみやげを用意しておくといいですね。</p></section>
+<section id="photos"><h2>思い出を写真に残そう</h2>
+<p>せっかくみんなが集まるビンゴ大会。楽しい思い出を写真に残しておきましょう。</p>
+<p>景品を手にしたときや、袋を開けたときは絶好のシャッターチャンス。どんな景品が当たったのかも、あとから見返すと楽しいものです。</p>
+<p>大会の最後には、景品を手にみんなで記念撮影を。</p>
+<p>締めのあいさつが終わると、帰り支度を始める人もいます。みんながそろっているうちに撮影しておきましょう。</p>
+<p>幹事さん自身も写真に写ることを忘れずに！</p></section>
+<section id="check"><h2>準備チェックリスト</h2>
+<p>ビンゴカードを用意しましょう。100円ショップなどでも手軽に購入できます。</p>
+<p>抽選には、ビンゴ抽選器やスマートフォン・タブレットのアプリを用意しましょう。</p>
+<p><small>※日本で一般的なビンゴカードは1〜75の数字を使います。海外製の抽選器やアプリでは数字の範囲が異なる場合があるので、注意しましょう。</small></p>
+<div class="checks" data-storage-key="teba-guide-v2"><div><strong id="count" aria-live="polite">0 / 12 完了</strong><button id="reset" type="button">チェックを外す</button></div>
+<h3>前日までに</h3>
+<label><input type="checkbox">ビンゴカードを人数分と予備に数枚用意した</label>
+<label><input type="checkbox">抽選器やアプリを用意した</label>
+<label><input type="checkbox">カードと抽選器の数字の範囲が合っていることを確認した</label>
+<label><input type="checkbox">景品とおみやげを用意した</label>
+<label><input type="checkbox">同時にビンゴが出たときのルールを決めた</label>
+<label><input type="checkbox">抽選する人、景品を渡す人、写真を撮る人を決めた</label>
+<label><input type="checkbox">プロジェクターやテレビに画面を映す方法を確認した（使用する場合）</label>
+<h3>当日、会場で</h3>
+<label><input type="checkbox">景品とおみやげを分けて並べた</label>
+<label><input type="checkbox">抽選器やアプリの動作を確認した</label>
+<label><input type="checkbox">プロジェクターやテレビに実際に画面を映して確認した（使用する場合）</label>
+<label><input type="checkbox">いちばん後ろの席からも数字が見え、声が聞こえることを確認した</label>
+<label><input type="checkbox">テストで引いた番号をリセットした</label>
+</div><small id="storage">チェックはこのブラウザに保存されます。共有先には引き継がれません。</small></section>
+<div class="end"><a class="btn " href="../../bingo/index.html#books"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>おたすけ帳にもどる</a><a href="#check">準備を確認する</a></div></article></main><footer><div class="wrap"><a href="../../index.html" class="brand"><img class="" src="../../zukan/img/reachTeva.png" alt="">てばさき</a><div><a href="../../index.html">公式トップ</a><a href="../../zukan/index.html">ずかん</a><a href="../../bingo/index.html">ビンゴ</a><a href="../../bingo/guide/index.html">大会の開き方</a></div><small>© てばさき</small></div></footer></body></html>

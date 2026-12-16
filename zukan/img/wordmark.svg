@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -13 518 295" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>てばさきずかん</title>
+<defs>
+  <path id="te" d="M26 49Q63 48 108 44C83 54 65 69 66 86Q67 108 101 109" transform="rotate(-9 68 77)"/>
+  <g id="ba" transform="rotate(3 193 67)">
+    <path d="M155 34Q147 77 156 105l8-13M182 51Q208 50 234 46M213 33C214 72 230 111 199 111C172 111 175 77 205 78Q224 80 240 94"/>
+    <path d="M230 11l5 9M249 9l4 9" class="small"/>
+  </g>
+  <path id="sa" d="M284 53Q326 54 365 43M314 27Q324 52 345 76L322 74M293 85Q294 109 346 104" transform="rotate(-6 324 72)"/>
+  <path id="ki" d="M410 43Q448 44 479 36M404 69Q443 67 486 59M437 23Q445 57 468 87L445 84M417 97Q424 114 467 112" transform="rotate(10 446 76)"/>
+  <g id="zu" stroke-linejoin="round" transform="rotate(-6 120 195)">
+    <path d="M76 170Q121 166 171 169M134 144L134 206C134 230 96 226 99 206S139 181 137 217Q135 239 110 249"/>
+    <path d="M158 134l4 9M178 132l4 9" class="small"/>
+  </g>
+  <path id="ka" d="M215 185C267 169 275 173 271 211S260 254 240 244M241 150Q235 199 211 239M292 168L305 201" transform="rotate(5 256 202)"/>
+  <path id="n" d="M389 159Q367 190 345 243C362 211 383 195 392 210C399 221 390 249 412 246Q431 245 443 213" transform="rotate(-6 393 207)"/>
+</defs>
+<style>.small {stroke-width:14} .edge .small {stroke-width:32}</style>
+<g class="edge" stroke="#fffef9" stroke-width="43"><use href="#te"/><use href="#ba"/><use href="#sa"/><use href="#ki"/><use href="#zu"/><use href="#ka"/><use href="#n"/></g>
+<g stroke-width="22"><use href="#te" stroke="#fa6353"/><use href="#ba" stroke="#218de3"/><use href="#sa" stroke="#f270a2"/><use href="#ki" stroke="#13b590"/></g>
+<g stroke-width="22"><use href="#zu" stroke="#1cb3d5"/><use href="#ka" stroke="#ff8534"/><use href="#n" stroke="#936edd"/></g>
+</svg>
